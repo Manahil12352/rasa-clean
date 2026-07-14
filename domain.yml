@@ -1,0 +1,364 @@
+version: '3.1'
+intents:
+- ask_bus_schedule
+- track_parcel
+- book_ticket
+- contact_support
+- ask_baggage
+- ask_refund
+- ask_facilities
+- ask_documents
+- ask_pricing
+- ask_travel_time
+- ask_delay
+- ask_pet
+- ask_stops
+- ask_payment
+- ask_age
+- ask_discount
+- ask_seat_change
+- ask_late_policy
+- greet
+- goodbye
+- fallback
+- ask_parcel_price
+- ask_distance
+- ask_booking_steps
+- ask_parcel_booking
+- ask_parcel_info
+- ask_how_are_you
+- say_thanks
+- complaint_lost_item
+- complaint_rude_staff
+- complaint_late_bus
+- menu
+- complaint_damaged_parcel
+- ask_frozen_item_shipping
+- ask_fragile_item_shipping
+- ask_food_packing
+responses:
+  utter_greet:
+  - text: 'Assalam-o-Alaikum! Welcome to TransNova!
+
+
+      I can help you with bus schedules, prices, parcel tracking, booking, baggage
+      info and more.
+
+
+      How can I help you today?'
+    buttons:
+    - title: 🎫 Book a ticket
+      payload: /book_ticket
+    - title: 📦 Track parcel
+      payload: /track_parcel
+    - title: 💰 Check price
+      payload: /ask_pricing
+    - title: 📞 Contact support
+      payload: /contact_support
+  utter_goodbye:
+  - text: 'Goodbye! Safe travels!
+
+      Allah Hafiz!'
+  utter_baggage:
+  - text: 'TransNova Baggage Policy:
+
+
+      - Free allowance : 20 kg per passenger
+
+      - Hand carry     : 1 small bag
+
+      - Extra baggage  : PKR 50 per extra kg
+
+      - Fragile items  : must be declared at counter
+
+      - Prohibited     : weapons, flammables, animals
+
+
+      For special cargo call 111-222-333'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+    - title: 📞 Contact Support
+      payload: /contact_support
+  utter_refund:
+  - text: 'TransNova Refund and Cancellation Policy:
+
+
+      - Full refund  : cancel 24 hrs before departure
+
+      - 50% refund  : cancel 6 to 24 hrs before
+
+      - No refund   : cancel less than 6 hrs before
+
+      - No show     : no refund
+
+
+      To cancel call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+    - title: 📞 Contact Support
+      payload: /contact_support
+  utter_facilities:
+  - text: 'TransNova Bus Facilities:
+
+
+      - Air Conditioned (AC)
+
+      - Reclining comfortable seats
+
+      - USB charging ports at every seat
+
+      - Dedicated luggage compartment
+
+      - Professional licensed drivers
+
+      - GPS tracked vehicles
+
+      - 24/7 customer support
+
+
+      More info: 111-222-333'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+    - title: 📞 Contact Support
+      payload: /contact_support
+  utter_documents:
+  - text: 'Documents Required for Booking:
+
+
+      - Original CNIC is mandatory for all passengers
+
+      - Children under 12 : B-Form or birth certificate
+
+      - Foreign nationals : valid passport
+
+
+      Note: Ticket is non transferable.
+
+      Help: 111-222-333'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+    - title: 📞 Contact Support
+      payload: /contact_support
+  utter_delay:
+  - text: 'For live bus delay or status updates please call 111-222-333
+
+      Email: support@transnova.pk
+
+
+      Our team will give you the latest update immediately.'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_pet:
+  - text: 'For queries about travelling with pets please call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_stops:
+  - text: 'For information about stops and route details please call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_payment:
+  - text: 'TransNova Payment Options:
+
+
+      - Cash at counter
+
+      - Online bank transfer
+
+
+      For more payment details call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_age:
+  - text: 'TransNova Age Policy:
+
+
+      - Adults     : full ticket price
+
+      - Children under 5  : free with adult
+
+      - Children 5 to 12  : half ticket price
+
+
+      For more info call 111-222-333'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_discount:
+  - text: 'For information about discounts and special offers please call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_seat_change:
+  - text: 'For seat selection or seat change requests please call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_late_policy:
+  - text: 'If your bus is late or delayed TransNova will notify you.
+
+
+      For delay compensation or complaints call 111-222-333
+
+      Email: support@transnova.pk'
+    buttons:
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_booking_steps:
+  - text: 'How to Book a Ticket:
+
+
+      1. Tell me your route (e.g. Lahore to Islamabad)
+
+      2. I will show available buses, timing and price
+
+      3. Call 111-222-333 to confirm and pay
+
+      4. Bring your CNIC on travel day'
+    buttons:
+    - title: 🎫 Show me buses
+      payload: /ask_bus_schedule
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_parcel_booking:
+  - text: 'How to Send a Parcel:
+
+
+      1. Call 111-222-333 or email support@transnova.pk
+
+      2. Share pickup city, delivery city, and approximate weight
+
+      3. Our team will confirm price and pickup time
+
+      4. You will get a tracking ID once booked'
+    buttons:
+    - title: 💰 Get price estimate
+      payload: /ask_parcel_price
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_parcel_info:
+  - text: 'TransNova Parcel Service:
+
+
+      - We deliver parcels between major cities on our bus network
+
+      - You can get a price estimate by weight and route
+
+      - Once booked you get a tracking ID to check status anytime'
+    buttons:
+    - title: 💰 Parcel price
+      payload: /ask_parcel_price
+    - title: 📦 Track parcel
+      payload: /track_parcel
+    - title: 🏠 Main Menu
+      payload: /greet
+  utter_how_are_you:
+  - text: I'm doing great, thanks for asking! Ready to help with your travel or parcel
+      needs. 🙂
+  utter_thanks_response:
+  - text: You're welcome! Let me know if you need anything else.
+  utter_more_help:
+  - text: Need anything else?
+    buttons:
+    - title: 🎫 Book a ticket
+      payload: /book_ticket
+    - title: 📦 Track parcel
+      payload: /track_parcel
+    - title: 💰 Check price
+      payload: /ask_pricing
+    - title: 📞 Contact support
+      payload: /contact_support
+  utter_ask_complaint_type:
+  - text: Sorry to hear that. What's the issue?
+    buttons:
+    - title: Lost item
+      payload: /complaint_lost_item
+    - title: Rude staff
+      payload: /complaint_rude_staff
+    - title: Bus was late
+      payload: /complaint_late_bus
+  utter_complaint_lost_item:
+  - text: Please visit the Lost & Found counter at your arrival terminal, or call
+      our helpline with your seat number and travel date so we can trace your item.
+  utter_complaint_rude_staff:
+  - text: We're sorry for the experience. Please share the staff member's name/ID
+      and the date — our customer relations team will follow up within 48 hours.
+  utter_complaint_late_bus:
+  - text: Apologies for the delay. Delays are usually due to traffic or weather. You
+      can check real-time status on our tracking page, or share your bus number and
+      we'll log this for review.
+  utter_complaint_damaged_parcel:
+  - text: We're sorry about that. Please share your parcel tracking ID and a brief
+      description (frozen, damaged, spoiled, etc.) — our team will inspect it and
+      arrange a replacement or refund as needed. You can also call 111-222-333 for
+      urgent cases.
+  utter_ask_frozen_item_shipping:
+  - text: 'Yes, we can ship frozen/perishable items with special handling:
+
+      - Must be packed in insulated/cold-chain packaging
+
+      - Declare item type at the counter (frozen food, medicine, etc.)
+
+      - Extra charge: PKR 100 for cold-chain handling
+
+      - Delivery time may be shorter to avoid spoilage
+
+      - Call 111-222-333 to confirm availability for your route'
+  utter_ask_fragile_item_shipping:
+  - text: 'Yes, we accept fragile items with extra care:
+
+      - Must be declared as ''Fragile'' at the counter
+
+      - Use bubble wrap or hard box packaging (we can help pack for a small fee)
+
+      - Fragile handling charge: PKR 100
+
+      - We recommend insurance for high-value fragile items
+
+      - Call 111-222-333 for breakable/glass item shipping queries'
+  utter_ask_food_packing:
+  - text: 'Tips for packing food for shipping:
+
+      - Use airtight, leak-proof containers
+
+      - Add ice packs or insulation for perishable food
+
+      - Seal the outer box well to avoid spills
+
+      - Label as ''Food Item'' so our team handles it appropriately
+
+      - For frozen/perishable food, mention it at booking so we can prioritize delivery
+
+      - Avoid liquids in glass containers — use plastic instead'
+actions:
+- action_live_bus_schedule
+- action_live_track_parcel
+- action_live_book_ticket
+- action_live_contact_support
+- action_live_fallback
+- action_live_pricing
+- action_live_travel_time
+- action_live_parcel_price
+- action_live_distance_km
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

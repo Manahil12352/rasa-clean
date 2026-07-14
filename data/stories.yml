@@ -1,0 +1,37 @@
+version: "3.1"
+
+stories:
+- story: greet then ask bus schedule
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_bus_schedule
+    - action: action_live_bus_schedule
+
+- story: greet then book ticket
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: book_ticket
+    - action: action_live_book_ticket
+
+- story: greet then ask price
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_pricing
+    - action: action_live_pricing
+
+- story: ask bus then book
+  steps:
+    - intent: ask_bus_schedule
+    - action: action_live_bus_schedule
+    - intent: book_ticket
+    - action: action_live_book_ticket
+
+- story: track parcel then contact support
+  steps:
+    - intent: track_parcel
+    - action: action_live_track_parcel
+    - intent: contact_support
+    - action: action_live_contact_support

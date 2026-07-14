@@ -1,0 +1,145 @@
+version: '3.1'
+rules:
+- rule: Bus schedule
+  steps:
+  - intent: ask_bus_schedule
+  - action: action_live_bus_schedule
+- rule: Track parcel
+  steps:
+  - intent: track_parcel
+  - action: action_live_track_parcel
+- rule: Book ticket
+  steps:
+  - intent: book_ticket
+  - action: action_live_book_ticket
+- rule: Pricing
+  steps:
+  - intent: ask_pricing
+  - action: action_live_pricing
+- rule: Travel time
+  steps:
+  - intent: ask_travel_time
+  - action: action_live_travel_time
+  - action: utter_more_help
+- rule: Parcel price
+  steps:
+  - intent: ask_parcel_price
+  - action: action_live_parcel_price
+  - action: utter_more_help
+- rule: Fallback
+  steps:
+  - intent: fallback
+  - action: action_live_fallback
+  - action: utter_more_help
+- rule: Distance km
+  steps:
+  - intent: ask_distance
+  - action: action_live_distance_km
+- rule: Contact support
+  steps:
+  - intent: contact_support
+  - action: action_live_contact_support
+- rule: Baggage
+  steps:
+  - intent: ask_baggage
+  - action: utter_baggage
+- rule: Refund
+  steps:
+  - intent: ask_refund
+  - action: utter_refund
+- rule: Facilities
+  steps:
+  - intent: ask_facilities
+  - action: utter_facilities
+- rule: Documents
+  steps:
+  - intent: ask_documents
+  - action: utter_documents
+- rule: Greet
+  steps:
+  - intent: greet
+  - action: utter_greet
+- rule: Goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+- rule: Delay
+  steps:
+  - intent: ask_delay
+  - action: utter_delay
+- rule: Pet
+  steps:
+  - intent: ask_pet
+  - action: utter_pet
+- rule: Stops
+  steps:
+  - intent: ask_stops
+  - action: utter_stops
+- rule: Payment
+  steps:
+  - intent: ask_payment
+  - action: utter_payment
+- rule: Age
+  steps:
+  - intent: ask_age
+  - action: utter_age
+- rule: Discount
+  steps:
+  - intent: ask_discount
+  - action: utter_discount
+- rule: Seat change
+  steps:
+  - intent: ask_seat_change
+  - action: utter_seat_change
+- rule: Late policy
+  steps:
+  - intent: ask_late_policy
+  - action: utter_late_policy
+- rule: Booking steps
+  steps:
+  - intent: ask_booking_steps
+  - action: utter_booking_steps
+- rule: Parcel booking
+  steps:
+  - intent: ask_parcel_booking
+  - action: utter_parcel_booking
+- rule: Parcel info
+  steps:
+  - intent: ask_parcel_info
+  - action: utter_parcel_info
+- rule: How are you
+  steps:
+  - intent: ask_how_are_you
+  - action: utter_how_are_you
+- rule: Thanks
+  steps:
+  - intent: say_thanks
+  - action: utter_thanks_response
+- rule: lost item complaint
+  steps:
+  - intent: complaint_lost_item
+  - action: utter_complaint_lost_item
+- rule: rude staff complaint
+  steps:
+  - intent: complaint_rude_staff
+  - action: utter_complaint_rude_staff
+- rule: late bus complaint
+  steps:
+  - intent: complaint_late_bus
+  - action: utter_complaint_late_bus
+- rule: damaged parcel complaint
+  steps:
+  - intent: complaint_damaged_parcel
+  - action: utter_complaint_damaged_parcel
+- rule: frozen item shipping inquiry
+  steps:
+  - intent: ask_frozen_item_shipping
+  - action: utter_ask_frozen_item_shipping
+- rule: fragile item shipping inquiry
+  steps:
+  - intent: ask_fragile_item_shipping
+  - action: utter_ask_fragile_item_shipping
+- rule: food packing inquiry
+  steps:
+  - intent: ask_food_packing
+  - action: utter_ask_food_packing

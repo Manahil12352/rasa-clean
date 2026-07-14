@@ -1,0 +1,587 @@
+version: "3.1"
+
+nlu:
+  - intent: ask_bus_schedule
+    examples: |
+      - Lahore to Islamabad
+      - Okara to Sahiwal
+      - bus from Lahore to Islamabad
+      - schedule Lahore Islamabad
+      - any bus from okara to sahiwal
+      - bus schedule
+      - when is next bus
+      - lhr to isl
+      - bus timing
+      - what time is bus
+      - is there a bus from okara to sahiwal
+      - show me buses
+      - bus from lahore
+      - okaraa to sahiwaal
+      - okra sahwl
+      - lahore islamabad bus
+      - okara sahiwal timing
+      - when does bus leave
+      - next bus from okara
+      - buses available
+      - bus departure time
+      - khi to lhr
+      - rwp to isl
+      - fsd to lhr
+      - lahore say islamabad
+      - okara say sahiwal
+      - lahore se islamabad bus
+      - okara se sahiwal jane ka time
+      - bus kab hai
+      - agla bus kab hai
+      - koi bus hai
+      - lahore islamabad schedule batao
+      - bus timing batao
+      - kab chalti hai bus
+      - islamabad jane wali bus
+      - lahore wali bus kab hai
+
+  - intent: track_parcel
+    examples: |
+      - track TN-PCL-20260525-QJXX
+      - parcel status
+      - track my parcel
+      - where is my parcel
+      - parcel tracking
+      - check my parcel
+      - where is my package
+      - parcel TN-PCL-20260525-QJXX status
+      - track package
+      - my parcel status
+      - what is status of my parcel
+      - track my shipment
+      - where is my delivery
+      - mera parcel kahan hai
+      - parcel track karo
+      - mera package kahan hai
+      - parcel ka status batao
+      - shipment kahan hai
+      - mera parcel pahuncha
+      - delivery kab hogi
+
+  - intent: book_ticket
+    examples: |
+      - book ticket
+      - I want to book
+      - how to book
+      - book a seat
+      - reserve ticket
+      - I want to travel
+      - buy ticket
+      - purchase ticket
+      - how do I book a bus ticket
+      - available buses
+      - show available seats
+      - book bus ticket
+      - I need a ticket
+      - I want to reserve a seat
+      - ticket chahiye
+      - ticket book karna hai
+      - seat reserve karna hai
+      - mujhe ticket chahiye
+      - booking karni hai
+      - ticket kaise milega
+      - seat kaise book karun
+      - travel karna hai
+
+  - intent: ask_pricing
+    examples: |
+      - how much is ticket
+      - ticket price
+      - fare from okara to sahiwal
+      - cost of ticket
+      - how much does it cost
+      - price of bus ticket
+      - ticket rates
+      - bus fare
+      - how much from lahore to islamabad
+      - what is the fare
+      - price list
+      - how much is the bus
+      - what is ticket cost
+      - show me prices
+      - ticket kitne ka hai
+      - kiraya kya hai
+      - lahore say islamabad kiraya
+      - kitne paise lagenge
+      - fare kya hai
+      - ticket ka rate batao
+      - kitna kiraya hai
+      - price batao
+
+  - intent: ask_baggage
+    examples: |
+      - baggage limit
+      - how much luggage
+      - luggage allowed
+      - bag limit
+      - how many bags
+      - weight limit
+      - how much weight allowed
+      - baggage policy
+      - can I bring extra luggage
+      - luggage rules
+      - how many kg allowed
+      - extra luggage charges
+      - luggage fee
+      - how much luggage can I carry
+      - kitna saman le ja sakta hun
+      - baggage kitna allowed hai
+      - extra saman ka kharcha
+      - saman ki limit kya hai
+      - kitne bag le ja sakte hain
+
+  - intent: ask_refund
+    examples: |
+      - refund policy
+      - can I get refund
+      - cancellation policy
+      - how to cancel ticket
+      - cancel my booking
+      - refund
+      - money back
+      - ticket cancellation
+      - can I cancel my ticket
+      - cancel booking
+      - what is cancellation fee
+      - how to get refund
+      - I want to cancel my ticket
+      - ticket cancel karna hai
+      - paise wapas milenge
+      - cancellation ka kya rule hai
+      - booking cancel karni hai
+      - refund kaise milega
+      - ticket wapas karna hai
+
+  - intent: ask_facilities
+    examples: |
+      - is there AC
+      - wifi on bus
+      - bus facilities
+      - is bus AC
+      - amenities
+      - what facilities
+      - is there internet
+      - comfortable bus
+      - bus features
+      - air conditioned
+      - charging ports
+      - is bus comfortable
+      - what is available on bus
+      - AC hai bus mein
+      - bus mein kya facilities hain
+      - charging port hai
+      - comfortable seats hain
+      - bus kaisi hai
+
+  - intent: ask_documents
+    examples: |
+      - what documents needed
+      - do I need CNIC
+      - documents required
+      - what ID needed
+      - passport or CNIC
+      - what to bring
+      - identification required
+      - do I need ID
+      - CNIC required
+      - what papers needed
+      - can I travel without CNIC
+      - is CNIC mandatory
+      - CNIC zaroori hai
+      - kaunsa document chahiye
+      - ID card zaroori hai
+      - kya passport chahiye
+      - documents kya chahiye
+
+  - intent: contact_support
+    examples: |
+      - help
+      - support
+      - customer care
+      - contact
+      - I need help
+      - talk to agent
+      - call support
+      - customer service
+      - complaint
+      - contact number
+      - phone number
+      - email address
+      - how to contact
+      - helpline
+      - I have a problem
+      - madad chahiye
+      - helpline number batao
+      - contact karna hai
+      - complaint karni hai
+      - agent se baat karni hai
+      - number do
+      - email kya hai
+
+  - intent: greet
+    examples: |
+      - hi
+      - hello
+      - assalam o alaikum
+      - hey
+      - good morning
+      - good evening
+      - salam
+      - aoa
+      - AOA
+      - hi there
+      - hey there
+      - good afternoon
+      - السلام علیکم
+      - walaikum assalam
+      - adaab
+      - hy
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you
+      - take care
+      - khuda hafiz
+      - Allah hafiz
+      - ok bye
+      - thanks bye
+      - shukriya
+      - alvida
+      - phir milenge
+      - theek hai bye
+
+  - intent: fallback
+    examples: |
+      - what can you do
+      - I do not understand
+      - random text
+      - something else
+      - what are your services
+      - tell me about yourself
+      - what is transnova
+      - who are you
+      - what else can you do
+      - samajh nahi aaya
+      - kya kar sakte ho
+      - mujhe samajh nahi aaya
+
+  - intent: ask_travel_time
+    examples: |
+      - how long from Okara to Sahiwal
+      - travel time Lahore to Islamabad
+      - how many hours from lahore to islamabad
+      - duration of journey
+      - kitne ghante lagenge
+      - kitna time lagta hai
+      - how long does it take
+      - journey time
+      - how many hours
+      - okara sahiwal kitna time
+      - lahore islamabad duration
+      - safar kitna lamba hai
+      - kitni der lagti hai
+      - time lagta hai kitna
+      - hours lagenge kitne
+
+  - intent: ask_delay
+    examples: |
+      - is bus on time
+      - is bus delayed
+      - bus late hai
+      - bus delay ho gai
+      - bus ki timing sahi hai
+      - is there any delay
+      - bus status
+      - bus abhi kahan hai
+
+  - intent: ask_pet
+    examples: |
+      - can I bring a pet
+      - pets allowed
+      - janwar le ja sakta hun
+      - pet travel
+      - can I travel with my dog
+      - animals allowed on bus
+
+  - intent: ask_stops
+    examples: |
+      - are there any stops
+      - does bus stop in between
+      - beech mein rukti hai bus
+      - intermediate stops
+      - bus ka rasta kya hai
+      - route mein stop hai
+      - kahan kahan rukti hai
+
+  - intent: ask_payment
+    examples: |
+      - how to pay
+      - payment method
+      - online payment
+      - can I pay online
+      - cash payment
+      - payment options
+      - kaise payment karun
+      - online pay kar sakta hun
+
+  - intent: ask_age
+    examples: |
+      - age limit
+      - child ticket
+      - bachon ka ticket
+      - minimum age
+      - can child travel alone
+      - age policy
+      - kitni umar chahiye
+
+  - intent: ask_discount
+    examples: |
+      - any discount
+      - student discount
+      - senior citizen discount
+      - discount hai koi
+      - offer hai koi
+      - cheap ticket
+      - discount ticket
+
+  - intent: ask_seat_change
+    examples: |
+      - can I change my seat
+      - seat selection
+      - seat change karna hai
+      - choose seat
+      - which seat will I get
+      - seat number kya hoga
+      - aisle seat chahiye
+
+  - intent: ask_late_policy
+    examples: |
+      - what if bus is late
+      - bus late ho to kya hoga
+      - delay compensation
+      - bus nahi aayi to
+      - what if I miss bus
+      - missed my bus
+      - bus chhoot gayi
+
+  - intent: ask_parcel_price
+    examples: |
+      - parcel price from Lahore to Karachi
+      - how much to send parcel
+      - parcel price Lahore to Multan 2kg
+      - send parcel cost
+      - parcel charges
+      - how much parcel from karachi to lahore
+      - parcel fee
+      - parcel rate
+      - cost to send 2kg parcel
+      - parcel price 5kg lahore karachi
+      - send parcel lahore to islamabad
+      - parcel bhejne ka kharcha
+      - parcel cost kya hai
+      - kitna lagega parcel bhejna
+      - parcel rate karachi lahore
+      - parcel price
+      - how much does parcel cost
+      - parcel ka kiraya
+      - 2kg parcel price
+      - parcel rate from multan to fsd
+      - parcel cost from lahore to karachi
+      - kitne ka parcel jayega
+      - parcel charges from multan to faisalabad
+      - parcel price per kg
+      - parcel ka rate per kg kya hai
+      - 3kg parcel ka kya rate hoga
+
+  - intent: ask_distance
+    examples: |
+      - distance from Lahore to Karachi
+      - how many km from lahore to islamabad
+      - kitne km hain
+      - km distance lahore karachi
+      - how far is karachi from lahore
+      - distance karachi islamabad
+      - kitni door hai
+      - how far lahore islamabad
+
+  - intent: ask_booking_steps
+    examples: |
+      - how to book
+      - steps to book
+      - booking process
+      - how do I book a ticket
+      - tell me how to book
+      - booking steps
+      - how to reserve seat
+      - ticket booking process
+      - how to purchase ticket
+      - ticket kaise book karun
+      - booking ka tarika batao
+      - seat reserve karne ka tarika
+      - ticket lene ka process
+      - how to buy bus ticket
+      - guide me to book
+
+  - intent: ask_parcel_booking
+    examples: |
+      - I want to send a parcel
+      - book a parcel
+      - send a parcel from lahore to karachi
+      - I want to book parcel delivery
+      - how do I send a parcel
+      - parcel bhejna hai
+      - parcel book karna hai
+      - mujhe parcel bhejna hai
+      - send package
+      - book courier
+      - how to send a package
+      - I need to ship a parcel
+      - want to courier something
+      - parcel delivery book karni hai
+      - parcel bhejne ke liye kya karna hoga
+      - mera parcel book kar do
+      - courier bhejna hai
+
+  - intent: ask_parcel_info
+    examples: |
+      - do you deliver parcels
+      - can I send a parcel
+      - parcel delivery service
+      - do you do courier
+      - is there parcel service
+      - tell me about parcel delivery
+      - parcel delivery kaise hoti hai
+      - kya aap parcel deliver karte hain
+      - parcel service hai kya
+      - how does parcel delivery work
+      - courier service available
+      - parcel service kya hai
+      - aap parcel bhejte hain kya
+
+  - intent: ask_how_are_you
+    examples: |
+      - how are you
+      - how are you doing
+      - what's up
+      - kya hal hai
+      - kaise ho
+      - aap kaise hain
+      - how's it going
+      - are you ok
+      - how do you do
+
+  - intent: say_thanks
+    examples: |
+      - thanks
+      - thank you
+      - thanks a lot
+      - shukriya
+      - bohat shukriya
+      - thanks bro
+      - appreciate it
+      - thank you so much
+      - great help thanks
+
+
+  - intent: complaint_lost_item
+    examples: |
+      - I lost my bag on the bus
+      - left my phone on the bus
+      - my luggage is missing
+      - lost item
+      - I forgot my item on board
+      - I think I left my bag on the bus
+      - my bag got left behind on the bus
+      - someone forgot my luggage on board
+      - I can't find my bag after the bus ride
+      - my suitcase is missing from the bus
+      - I left my wallet on the bus seat
+      - my jacket was left on the bus
+      - I forgot my charger on the bus
+      - my backpack disappeared during travel
+      - lost my belongings on the bus
+      - I misplaced my bag during the trip
+      - my item went missing on the bus
+      - bus staff didn't return my lost bag
+      - I left something behind on the bus
+      - help me find my lost bag
+
+  - intent: complaint_rude_staff
+    examples: |
+      - the driver was rude to me
+      - staff behaved badly
+      - conductor was disrespectful
+      - rude staff
+      - employee was impolite
+
+  - intent: complaint_late_bus
+    examples: |
+      - the bus was late
+      - my bus didn't arrive on time
+      - bus delay
+      - waited too long for the bus
+      - late bus
+
+  - intent: complaint_damaged_parcel
+    examples: |
+      - my parcel is frozen what to do
+      - my parcel arrived damaged
+      - parcel is broken
+      - my package is spoiled
+      - parcel got wet during delivery
+      - item inside parcel is crushed
+      - my parcel was frozen during transit
+      - the box arrived smashed
+      - contents of my parcel are ruined
+      - my parcel is leaking
+      - parcel quality issue after delivery
+      - the item inside my parcel is melted
+      - my frozen item parcel got damaged
+      - parcel condition is bad
+      - received a damaged package
+
+  - intent: ask_frozen_item_shipping
+    examples: |
+      - I want to send a frozen item
+      - can I ship frozen food
+      - how to send frozen parcel
+      - do you deliver frozen items
+      - can I send ice cream by parcel
+      - shipping frozen meat
+      - send a cold item by parcel
+      - I need to ship perishable goods
+      - frozen item delivery service
+      - can you transport frozen food safely
+      - sending medicine that needs to stay cold
+
+  - intent: ask_fragile_item_shipping
+    examples: |
+      - I want to send a fragile item
+      - can I ship glass items
+      - how to send breakable items
+      - do you handle fragile parcels
+      - shipping fragile electronics
+      - send a glass vase by parcel
+      - I need to ship something delicate
+      - fragile item delivery service
+      - can you transport breakable items safely
+      - sending ceramic items carefully
+
+  - intent: ask_food_packing
+    examples: |
+      - I want to send food how should I pack it
+      - how do I pack food for shipping
+      - best way to pack food parcel
+      - tips for sending food by parcel
+      - how should I pack food item
+      - packing food for delivery
+      - how to safely send food
+      - what packaging do I need for food parcel
+      - how to ship food without spilling
